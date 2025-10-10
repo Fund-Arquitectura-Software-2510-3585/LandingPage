@@ -1,177 +1,130 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="">
-
-    <!--Enlace a FontAwesome cdn-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css" integrity="sha512-1PKOgIY59xJ8Co8+NE6FZ+LOAZKjy+KY8iq0G4B3CyeY6wYHN3yt9PW0XpSriVlkMXe40PTKnXrLnZ9+fkDaog==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    <!--Enlace a Light galley-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/1.4.0/css/lightgallery.min.css" integrity="sha512-xLycG5abLZLbm0komL9tmCAgzIKW1BpA8MvK1SRLNyWvKos+3xXCGYzYlFGoav7OH3275iEfKUWEgMnv+K5JWg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    <!--Hoja de estilos-->
+    <meta name="description" content="ArtCollab is a digital platform connecting writers and illustrators.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/1.4.0/css/lightgallery.min.css">
     <link rel="stylesheet" href="styles.css">
-
-    <!--Imágenes recopiladas de https://storyset.com/search -->
     <title>ArtCollab</title>
 </head>
 <body>
 
-<!--INICIO DEL HEADER-->
-
+<!--HEADER-->
 <header class="header">
     <a href="#" class="logo">ArtCollab</a>
     <nav class="navbar">
         <a href="#home">Home</a>
         <a href="#explorar">Explore</a>
         <a href="#colabora">Collaborations</a>
-        <a href="#hero">Hero</a>
+        <a href="#hero">Mission</a>
+        <a href="#plans">Plans</a>
         <a href="https://drawnet-artcolla-b.netlify.app" target="_blank">Our page</a>
-        <a href="index.html" id="language-toggle">ES/EN</a>
+        <a href="index.html" id="language-toggle">EN/ES</a>
     </nav>
     <div id="menu-btn" class="fas fa-bars"></div>
 </header>
 
-<!--FIN DEL HEADER-->
-
-<!--INICIO DE INICIO-->
+<!--HOME-->
 <section class="home" id="home">
     <div class="content">
         <h3>Welcome to ArtCollab</h3>
-        <p>Focused on connecting writers and illustrators to foster creative collaborations in a specialized environment</p>
+        <p>Focused on connecting writers and illustrators to foster creative collaborations in a specialized environment.</p>
     </div>
 </section>
-<!--FIN DE INICIO-->
 
-<!--INICIO DE EXPLORAR-->
-
+<!--EXPLORE-->
 <section class="explorar" id="explorar">
-
     <h1 class="heading"><span>Explore</span></h1>
-    <br>
     <h1 class="heading"><span>Trending Books</span></h1>
-    <br>
-    <br>
     <div class="box-container">
-        <!--1-->
-        <div class="box">
-            <img src="assets/libro1.jpg" alt="libro 1">
-        </div>
-        <!--2-->
-        <div class="box">
-            <img src="assets/libro2.png" alt="libro 2">
-        </div>
-        <!--3-->
-        <div class="box">
-            <img src="assets/libro3.jpg" alt="libro 3">
-        </div>
-        <!--4-->
-        <div class="box">
-            <img src="assets/libro4.png" alt="libro 4">
-        </div>
+        <div class="box"><img src="assets/libro1.jpg" alt="book 1"></div>
+        <div class="box"><img src="assets/libro2.png" alt="book 2"></div>
+        <div class="box"><img src="assets/libro3.jpg" alt="book 3"></div>
+        <div class="box"><img src="assets/libro4.png" alt="book 4"></div>
     </div>
-
-    <br>
-    <br>
-    <br>
     <h1 class="heading"><span>Trending Illustrators</span></h1>
-    <br>
-    <br>
     <div class="box-container">
-        <!--1-->
-        <div class="box">
-            <img src="assets/ilustrador1.jpg" alt="ilustrador 1">
-            <div class="content">
-                <h1>Raquel Córcoles</h1>
-            </div>
-        </div>
-        <!--2-->
-        <div class="box">
-            <img src="assets/ilustrador2.png" alt="ilustrador 2">
-            <div class="content">
-                <h1>Gabriel Picolo</h1>
-            </div>
-        </div>
-        <!--3-->
-        <div class="box">
-            <img src="assets/ilustrador3.jpg" alt="ilustrador 3">
-            <div class="content">
-                <h1>Esther Gili</h1>
-            </div>
-        </div>
-        <!--4-->
-        <div class="box">
-            <img src="assets/ilustrador4.png" alt="ilustrador 4">
-            <div class="content">
-                <h1>María Hesse</h1>
-            </div>
-        </div>
+        <div class="box"><img src="assets/ilustrador1.jpg" alt="illustrator 1"><div class="content"><h1>Raquel Córcoles</h1></div></div>
+        <div class="box"><img src="assets/ilustrador2.png" alt="illustrator 2"><div class="content"><h1>Gabriel Picolo</h1></div></div>
+        <div class="box"><img src="assets/ilustrador3.jpg" alt="illustrator 3"><div class="content"><h1>Esther Gili</h1></div></div>
+        <div class="box"><img src="assets/ilustrador4.png" alt="illustrator 4"><div class="content"><h1>María Hesse</h1></div></div>
     </div>
-    <br>
-    <br>
 </section>
 
-<!--FIN DE EXPLORAR-->
-
-<!--INICIO DE COLABORACIONES-->
-
+<!--COLLABORATIONS-->
 <h1 class="heading"><span>Collaborations</span></h1>
-
 <section class="colabora" id="colabora">
     <div class="row">
-        <div class="image">
-            <img src="assets/solicitud.png" alt="Colaboración escritor-ilustrador">
-        </div>
+        <div class="image"><img src="assets/solicitud.png" alt="Writer-Illustrator Collaboration"></div>
         <div class="content">
             <h3 class="title">Send request</h3>
-            <br>
-            <p class="text">
-                As a writer, you can browse illustrator profiles in the app. If you find someone you'd like to work with, simply click the <b>Request Collaboration</b> button on their profile. The system will automatically send a request to the selected illustrator, notifying them of your interest in collaborating on a project.
-            </p>
+            <p class="text">As a writer, you can browse illustrator profiles and click <b>Request Collaboration</b> to send an invitation. The system will notify the illustrator of your interest.</p>
         </div>
     </div>
-
     <div class="row">
         <div class="content">
-            <h3 class="title">Send postulation</h3>
-            <br>
-            <p class="text">
-                Illustrators can submit their application for the project of their choice. Writers can access their application inbox to view all received contributions. Each new application will appear with a <b>Pending</b> status, allowing the illustrator to review it and decide whether to accept or reject the writer's proposal.
-            </p>
+            <h3 class="title">Submit proposal</h3>
+            <p class="text">Illustrators can apply to available projects. Writers can review incoming proposals and decide whether to accept or decline them.</p>
         </div>
-        <div class="image">
-            <img src="assets/postulacion.png" alt="Bandeja de solicitudes">
-        </div>
+        <div class="image"><img src="assets/postulacion.png" alt="Application inbox"></div>
     </div>
 </section>
-<!--FIN DE COLABORACIONES-->
 
-<!--INICIO DE HERO-->
+<!--MISSION-->
 <section class="hero" id="hero">
     <h1 class="heading"><span>Our mission</span></h1>
-    <br>
-    <br>
     <div class="box-container">
         <div class="box">
-            <img src="assets/mision1.png" alt="Misión">
-            <br>
+            <img src="assets/mision1.png" alt="Mission">
             <h3>Promoting visual artists</h3>
-            <p>We promote the growth and visibility of visual artists through a specialized digital platform that allows them to share and monetize their illustrated works.</p>
+            <p>We promote the growth and visibility of visual artists through a digital platform that allows them to share and monetize their illustrated works.</p>
         </div>
         <div class="box">
-            <img src="assets/mision2.jpg" alt="Innovación">
-            <br>
+            <img src="assets/mision2.jpg" alt="Innovation">
             <h3>Innovative formats</h3>
-            <p>Promote access to and dissemination of narrative content in innovative formats, such as illustrated books and comics.</p>
+            <p>We foster access to narrative content in modern formats such as illustrated books and comics.</p>
         </div>
     </div>
 </section>
-<!--FIN DE HERO-->
 
-<!--INICIO DEL PIE DE PÁGINA-->
+<!--PLANS-->
+<section class="planes" id="plans">
+  <h1 class="heading"><span>Subscription Plans</span></h1>
+
+  <div class="box-container">
+    <!-- FREE -->
+    <div class="box">
+      <h3>Free Plan</h3>
+      <p>Get started on ArtCollab and build your presence.</p>
+      <ul>
+        <li>✔ Access to writer & illustrator profiles</li>
+        <li>✔ 1 active collaborative project</li>
+        <li>✔ Limited portfolio viewing</li>
+        <li>✖ No visibility boost</li>
+      </ul>
+      <a href="#" class="btn">Start Free</a>
+    </div>
+
+    <!-- PREMIUM -->
+    <div class="box premium">
+      <div class="badge">+ Visibility</div>
+      <h3>Premium Plan</h3>
+      <p>Increase reach for your posts and get search priority.</p>
+      <ul>
+        <li>✔ Everything in Free</li>
+        <li>✔ <b>Visibility boost</b> (featured in lists & recommendations)</li>
+        <li>✔ Priority support & analytics</li>
+      </ul>
+      <a href="#" class="btn">Upgrade to Premium</a>
+    </div>
+  </div>
+</section>
+
+
+<!--FOOTER-->
 <section class="footer">
     <div class="box-container">
         <div class="box">
@@ -179,30 +132,24 @@
             <a href="#home"><i class="fas fa-arrow-right"></i>Home</a>
             <a href="#explorar"><i class="fas fa-arrow-right"></i>Explore</a>
             <a href="#colabora"><i class="fas fa-arrow-right"></i>Collaborations</a>
-            <a href="#hero"><i class="fas fa-arrow-right"></i>Hero</a>
+            <a href="#hero"><i class="fas fa-arrow-right"></i>Mission</a>
         </div>
-
         <div class="box">
             <h3>Follow Us</h3>
             <a href="#"><i class="fab fa-facebook-f"></i>Facebook</a>
             <a href="#"><i class="fab fa-github"></i>GitHub</a>
             <a href="#"><i class="fab fa-twitter"></i>Twitter</a>
         </div>
-
         <div class="box">
             <h3>Contact</h3>
-            <a href="#contact"><i class="fas fa-envelope"></i>Email</a>
-            <a href="#contact"><i class="fas fa-phone"></i>Teléfono</a>
-            <a href="#contact"><i class="fas fa-map-marker-alt"></i>Ubicación</a>
+            <a href="#"><i class="fas fa-envelope"></i>Email</a>
+            <a href="#"><i class="fas fa-phone"></i>Phone</a>
+            <a href="#"><i class="fas fa-map-marker-alt"></i>Location</a>
         </div>
     </div>
-
-    <div class="credit">Created by <span>DrawNet</span> | all rights reserved</div>
+    <div class="credit">Created by <span>DrawNet</span> | All rights reserved</div>
 </section>
-<!--FIN DEL PIE DE PÁGINA-->
 
-<!--Scripts JS-->
 <script src="script.js"></script>
-
 </body>
 </html>
